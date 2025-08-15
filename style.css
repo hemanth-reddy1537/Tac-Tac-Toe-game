@@ -1,0 +1,162 @@
+body{
+    background-color: rgb(219, 219, 209);
+    text-align: center;
+}
+main h1{
+    font-size: 40px;
+
+}
+.s1{
+    color:green
+}
+.s2{
+    color:red;
+}
+.s3{
+    color:yellow;
+}
+.caption{
+    color:rgb(37, 53, 12);
+    font-family: cursive;
+    font-size: larger;
+    font-style: italic;
+}
+.container{
+    height:80vmin;
+    
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.game{
+    height:70vmin;
+    width:65vmin;
+    display:flex;
+    flex-wrap: wrap;
+    border:1px solid rgb(224, 190, 195);
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+.box{
+    background-color: rgb(138, 171, 200);
+    color:aquamarine;
+    height:20vmin;
+    width:20vmin;
+    border-radius: 40px;
+    border:none;
+    padding:5px;
+    font-size:10vmin;
+    font-family:  cursive;
+    flex: 1 1 calc(33.333% - 1.5vmin);
+    aspect-ratio: 1 / 1;
+    box-shadow: 0 0 8px rgba(0,0,0,0.2);
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+.box:hover {
+    transform: scale(1.05);
+    background-color: rgba(107, 23, 23, 0.25);
+}
+
+.reset{
+    height:6vmin;
+    width:15vmin;
+    font-size: 3vmin;
+    background-color: rgb(205, 139, 163);
+    color:green;
+    font-weight: 600;
+    border:none;
+    box-shadow: 0 0 0 1px rgb(145, 30, 30);
+    border-radius:100px;
+}
+.msg{
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    z-index: 999;
+    animation: fadeIn 0.5s ease forwards;
+}
+.msg p{
+    font-size:5vmin;
+    font-family: cursive;
+    font-weight:bolder;
+    color:rgb(240, 91, 22);
+}
+.msg .congrats{
+    color:rgb(160, 107, 107);
+}
+.msg button{
+    height:8vmin;
+    width:18vmin;
+    font-size:20px;
+    font-style: italic;
+    color:rgb(146, 109, 181);
+    border-radius: 50px;
+    box-shadow: 0 0 5px pink;
+    border: none;
+    background-color: antiquewhite;
+}
+.turn{
+    font-size: 30px;
+    color :rgba(226, 55, 121, 0.801)
+}
+.turn span{
+    color:green;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+    font-style: italic;
+}
+.hide{
+    display: none;
+}
+#rulesShow{
+background-color: beige;
+box-decoration-break: slice;
+color:rgb(106, 217, 201);
+background-color: rgb(68, 52, 152);
+border:none;
+border-radius:5%;
+box-shadow: 2px 3px 6px pink;
+}
+#rules{
+    color:rgb(91, 31, 59);
+    height:fit-content;
+    box-shadow: 3px solid pink;
+}
+#closeRules{
+    margin :10px;
+    padding:5px;
+    font-size: 20px;
+    color:blanchedalmond;
+    background-color: rgba(121, 233, 41, 0.966);
+    border: none;
+    border-radius: 20;
+    
+}
+@media (max-width: 500px) {
+    .game {
+        gap: 1vmin;
+        width: 90vw;
+        height: 90vw;
+    }
+
+    .box {
+        font-size: clamp(1.5rem, 8vmin, 3rem);
+    }
+
+    .reset,
+    .new-game {
+        width: 100%;
+        padding: 0.8rem;
+        font-size: 1rem;
+    }
+
+    body {
+        padding: 1rem;
+    }
+}

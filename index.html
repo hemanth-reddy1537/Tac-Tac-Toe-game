@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-tac-toe</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+<body>
+   
+    <main>
+        <h1 class="animate__animated animate__fadeInTopLeft"><span class="s1">Tic</span>-<span class="s2">Tac</span>-<span class="s3">Toe</span></h1>
+        <p class="caption">lets challange your freinds </p>
+        <div class="msg animate__animated animate__rubberBand hide">
+        <p class="congrats ">congrats <i class="fa-solid fa-star" style="color: #FFD43B;"></i><i class="fa-solid fa-star" style="color: #FFD43B;"></i></p>
+        <p class="won">Winner</p>
+        <button class="new-game">New game</button>
+    </div>
+        <p class="turn">player ' <span>x</span> ' turn</p>
+        <div class="container animate__animated animate__zoomInDown">
+            <div class="game">
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+
+            </div>
+        </div>
+        <p>want to know rules <button id="rulesShow">click here</button></p>
+        <div id="rules" style="display:none">
+            <h2>Rules of the game are </h2>
+            <p>A box can me modify once only can't over write it </p>
+            <p>players must play one by one</p>
+            <p>if any player got 3 boxes filled in
+                <br>any direction then he won the game</p>
+            <p>IF any of the player dont get the three continuosly <br>then the game is draw</p>
+            <button id="closeRules">close</button>
+        </div>
+        <button class="reset">Restart </button>
+    </main>
+    <script src="script.js"></script> 
+</body>
+</html>
